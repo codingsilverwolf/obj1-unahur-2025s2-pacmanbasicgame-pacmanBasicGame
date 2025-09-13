@@ -4,14 +4,17 @@ import example.*
 program pacmanGame {
 	
 	// límites del juego
-	game.width(14)
-	game.height(8)
+	game.width(192)
+	game.height(108)
+	game.cellSize(5) // pixels
 	
 	// fondo
 	game.boardGround("pacmanBackground.jpg")
 	
 	// personaje principal
 	game.addVisualCharacter(pacman)
+	keyboard.w().onPressDo({pacman.position(pacman.position().up(1))})
+	keyboard.s().onPressDo({pacman.position(pacman.position().down(1))})
 	
 	// que arranque el juego!
 	game.start()
