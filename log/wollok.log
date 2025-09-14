@@ -277,3 +277,18 @@
 {"level":"info","message":"onRequest - STRONG_FILES_CHANGED:/home/dodain/workspace/wollok-dev/wollok-workspace/migracion-proyectos/pacmanBasicGame/videos/demo.gif","timestamp":"2024-05-24T00:31:26.245Z"}
 {"level":"info","message":"onRequest - WORKSPACE_URI:file:///home/dodain/workspace/wollok-dev/wollok-workspace/migracion-proyectos/pacmanBasicGame","timestamp":"2024-05-24T00:31:26.421Z"}
 {"level":"info","message":"Removing diagnostics from /home/dodain/workspace/wollok-dev/wollok-workspace/migracion-proyectos/pacmanBasicGame/videos/demo.gif","timestamp":"2024-05-24T00:31:26.557Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":191,"timestamp":"2025-09-13T13:27:56.396Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":102,"timestamp":"2025-09-13T13:27:56.501Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":146,"timestamp":"2025-09-13T13:27:56.720Z"}
+{"level":"info","message":"⌛ Validating example.wlk","timeElapsed":109,"timestamp":"2025-09-13T13:27:56.921Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":117,"timestamp":"2025-09-13T13:27:57.037Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":232,"timestamp":"2025-09-14T22:55:25.956Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":140,"timestamp":"2025-09-14T22:55:26.100Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":158,"timestamp":"2025-09-14T22:55:26.367Z"}
+{"level":"info","message":"⌛ Validating example.wlk","timeElapsed":153,"timestamp":"2025-09-14T22:55:26.720Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":163,"timestamp":"2025-09-14T22:55:26.890Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":127,"timestamp":"2025-09-14T22:57:35.966Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":142,"timestamp":"2025-09-14T22:57:36.134Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":156,"timestamp":"2025-09-14T23:01:33.935Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":127,"timestamp":"2025-09-14T23:01:35.198Z"}
+{"level":"info","message":"⌛ Validating pgmProgram.wpgm","timeElapsed":104,"timestamp":"2025-09-14T23:01:51.779Z"}
